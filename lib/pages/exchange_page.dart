@@ -136,7 +136,7 @@ class _ExchangePageState extends State<ExchangePage>
                                 children: [
                                   CurrencyFlag(currencyCode: c.code),
                                   const SizedBox(width: 8),
-                                  Text("${c.code} + | ${c.name}"),
+                                  Text("${c.code} | ${c.name}"),
                                 ],
                               ),
                             ),
@@ -170,7 +170,7 @@ class _ExchangePageState extends State<ExchangePage>
                                 children: [
                                   CurrencyFlag(currencyCode: c.code),
                                   const SizedBox(width: 8),
-                                  Text("${c.code} + | ${c.name}"),
+                                  Text("${c.code} | ${c.name}"),
                                 ],
                               ),
                             ),
